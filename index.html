@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Story of Croissant</title>
+    <meta name="description" content="이 웹사이트는 크루아상이 사실은 전쟁의 복수심으로 태어났다는 역사를 보여줍니다. 1683년 빈 공방전의 영웅담부터 마리 앙투아네트의 이야기, 그리고 현대의 다양한 크루아상들까지. 단순한 빵을 넘어선, 역사와 문화가 겹겹이 쌓인 드라마를 경험하세요!">
+    <meta property="og:image" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+
+    html{
+    font-family: "Noto Sans KR", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal; line-height: 1.6; word-break: keep-all; 
+    }
+@font-face {
+    font-family: 'GMarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'LineSeed';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/LINESeedKR-Rg.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LineSeed';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/LINESeedKR-Bd.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+        body,h1,h2,p,ul{margin: 0; padding: 0;}
+        body{cursor: url(cursor.png),auto;}
+        h1{font-family: 'GMarketSans'; font-weight: 900; font-size: 19rem; color: black;
+            position: relative; left: -510px; padding: 100px;}
+        .the{font-size: 2.5rem; font-weight: 600; position: relative; left: -392px; top: 218px;}
+        .ending{font-family:'GMarketSans'; font-weight:900; font-size:10rem; color: white; position: relative; top: -77px; left:1px;}
+        h2{ ;font-weight: 700; }
+        p{font-weight: 400; padding-top: 50px;}
+        .first{font-weight:500; font-size:1.5rem;  padding-bottom: 89px; position: relative;
+            left: -392px; top: -152px;}
+        .cro{width: 454px; position: absolute; right: 357px; top: 240px; z-index: 2}
+        .croi{width:301px; position: absolute; right: 463px; top: 92px; z-index: 1}
+        .re{width: 344px; position: absolute; right: 404px; top: 630px; }
+        .plate{width: 611px; position: absolute; right: 269px; top: 759px; animation: rot 2.5s  
+            ease-out infinite ;}
+             @keyframes rot {from{transform: rotateY(0deg);} to{transform: rotateY(360deg);}}
+        header{width: 800px; margin: auto; padding-top: 20px;}
+        section{background: white; padding: 100px;}
+        
+        .wrap{width: 800px; margin:auto;}
+        .wrapp{width: 900px; margin: auto;}
+        .wrappp{width: 800px; margin: auto;}
+        .circle{background: saddlebrown;color:white ;margin: 0px; padding: 159px; border-radius: 50%; }
+        .cir{width: 300px; position: relative; padding-top: 77px; left: 245px; }
+        .fork{width: 329px; position: absolute; left: 306px; top: 1201px;}
+        .left{width: 342px;position: absolute; left: 216px; top: 297px; z-index:1; }
+        .right{width: 342px; position: absolute; right:194px; top: 297px;z-index: 1;}
+        .right-end{width: 245px; position: absolute; right: -99px; top: 328px;}
+        .left-end{width: 245px; position: absolute; left: -68px; top: 328px;}
+        .brown{background: saddlebrown; color: white; margin: auto; padding:0;}
+        .light{background:#FFF9EB}
+        .le{text-align:center; font-size: 2.5rem; 
+            padding-bottom: 46px;}
+        .flex{display: flex; justify-content: space-between;}
+        .br-brown{background: white;}
+        .crois{width: 151px; position: absolute; top: 1037px; left: 776px; }
+        .white{color: saddlebrown; font-weight: 500; font-size: 1.5rem; cursor: pointer; z-index: 8;}
+        .but{font-size: 2rem; padding-top: 50px; padding-bottom: 28px; text-align: center;}
+        .cen{font-weight: 500; font-size: 1.5rem; text-align: center;}
+        .croissa{width: 136px; position: relative; right: -322px; top: -61px; animation: rotate 3s linear infinite;}
+            @keyframes rotate {0% {transform: rotate(0deg);} 100% {transform: rotate(360deg);}}
+        .what{width: 282px; position: relative; left:243px; top: -114px;}
+        .war{background: url(war.jpg); background-attachment: fixed; background-size: cover;}
+        .warr{color: white; text-shadow: 0px 5px 6px black; padding: 80px; 
+            position: relative; left: -162px;font-size: 3.5rem; line-height: 1.3;}
+        .warrr{color: white; text-shadow: 0px 5px 10px black; padding: 80px; position: relative;
+            left: -162px;}
+        .how{text-align: right; font-size: 3.5rem; position: relative;top: 131px; right: 20px;}
+        .peter{width: 458px; position: relative; left: 453px; top: 222px;}
+        .line{width: 652px; position: absolute; left: 633px; top: 4953px;}
+        .wender{position: relative; left: -123px; top:-229px; font-size:1.25rem; text-shadow: 0px 5px 10px black; }
+        
+        .flag{width: 610px; position:relative; left :-125px; top: 169px;z-index: 1;}
+        .win{text-align: right; z-index: 3; position: relative; font-size: 1.25rem; text-shadow: 0px 5px 10px black; top: -220px; right: -56px;}
+        .kip{font-size: 6rem; text-align: center; font-family: 'GMarketSans'
+        ;  animation: glow 1s infinite alternate linear;}
+/*      css animation definition*/
+         @keyframes glow{from{text-shadow: 0px 0px 0px saddlebrown;}
+            to{text-shadow: 0px 10px 13px saddlebrown;}}
+        .kipf{width: 853px; position: relative; right: 17px;}
+        .and{font-size: 2rem; color: saddlebrown;position: relative; top: -13px;
+         animation: rot 3s ease-out infinite ;}
+            @keyframes rot {from{transform: rotateY(0deg);} to{transform: rotateY(360deg);}}
+        .cre{text-align: center; color: white; text-shadow: 0px 4px 3px black; position: relative;right: -5px; top: -418px; }
+        .spr{text-align: center;}
+        .again{background: url(https://www.kingarthurbaking.com/sites/default/files/inline-images/cafe.jpg); background-attachment: fixed; background-size: cover;
+            color: black; text-align: center; opacity: 1;}
+    
+        .marii{padding-top: 0; position: relative; top: 19px;}
+        .artboard{margin: auto;
+                background: white; opacity: 0.9; padding: 20px; border-radius: 50%; font-family: 'LineSeed'}
+        .okk{font-size: 4rem; position: relative; top: 15px;}
+        .butter{width: 400px; position: relative; right: -430px; top: -433px;}
+        .plus1{font-size: 6rem; position: absolute; right: 611px; top: 7639px; }
+        .egg{width: 400px; position: relative; right: -433px; top: -162px;}
+        .plus2{font-size: 6rem; position: absolute;right: 611px; top: 8100px;}
+        .whip{width: 697px; position: absolute; right:186px; top:8278px; z-index: 3;}
+        .cr{position: relative; left: -246px; top: 100px;}
+        .after{position: relative; left: -246px; top: 300px;}
+        .ccr{text-align: center; font-family:'GMarketSans'; font-size:8rem;
+        position:relative; right:275px;top: -40px; z-index:3; color:saddlebrown; }
+        .butt{font-size: 7rem; font-family: 'GMarketSans'; position: relative; left: -246px;}
+        .eg{font-size: 6rem; font-family: 'GMarketSans'; position: absolute; right: 229px; top: 7638px;}
+        .spl{width: 1094px; position: absolute; right: 399px;top: 8278px; z-index: 1;}
+        .crr{width: 448px; position: absolute; top: 8588px; z-index: 2;right: 669px;}
+        .now{text-align: center; padding-top: 241px;}
+        .crodle{width: 1324px; left: -253px; position: relative; top: 122px;}
+        .ny{text-align: center; position: relative; left: -170px; top: -559px;font-family: 'LineSeed';
+            color: saddlebrown;}
+        .kd{text-align: center; position:relative; left:-63px; top: -559px;font-family: 'LineSeed';
+            color: saddlebrown;}
+        .coo{text-align: center; position: relative; right: -9px; top: -559px;font-family: 'LineSeed';
+            color: saddlebrown;}
+        .ff{text-align: center; position: relative; right:-127px; top: -559px;font-family: 'LineSeed';
+            color: saddlebrown;}
+        .nyy{text-align: center; font-weight: 600; font-size: 1.8rem; font-family: 'LineSeed'; position: relative; top: -112px;}
+        .you{color: saddlebrown; text-align: left; font-family: 'LineSeed'; font-size: 2rem;
+            padding: 100px; position: relative; top: -60px; left: -202px;}
+        .rem{text-align: right; font-size: 2rem; font-weight: 800;font-family: 'LineSeed'; padding: 100px; position: relative; right: -200px; top: 59px;}
+       
+        .wall{background: url(endset.jpg); background-size: cover; background-attachment: fixed;}
+        
+        
+        .footer{background: saddlebrown; color: white; text-align: center; font-size: 1.3rem; font-weight: 400; padding: 20px;}
+        .end1{text-align: left; font-size: 1.2rem; font-weight: 500; position: relative;left: 70px; top: 54px;}
+        .intro{font-size: 0.85rem; font-weight: 200; text-align: left; position: relative; left: 70px; top: 80px;}
+        .cop{font-size: 1rem; font-weight: 300; padding:0; position:relative; top:-42px; }
+        .end2{ position: relative; right:-330px;top: -139px; font-size: 1rem; font-weight: 400; }
+        .end3{font-size: 1rem; font-weight: 400; position:relative; right:-330px;top:-140px; }
+        .end4{font-size: 1rem; font-weight: 400; position: relative; right:-330px; top: -144px;}
+        a{text-decoration: none; color: white; border-bottom: 2px solid white; transition: all 1s;}
+        a:hover{color: black; font-size: 1.3rem; border-bottom: 3px solid saddlebrown;}
+        .email{font-size: 1rem; font-weight: 400; position: relative; text-align: left; left:70px; top:-122px;}
+        .dot{width: 372px; position: absolute; right: 448px; top:11377px;}
+        ul{list-style: none;}
+        ul li a:hover{background: saddlebrown; color: white; transition: all 1s;}
+        ul li a{text-decoration: none; display: block; padding: 8px 12px; color: saddlebrown;}
+
+    </style>
+</head>
+<body>
+    <nav class="br-brown">
+        <div class="wrapp flex">
+            <div class="logo">
+                   <h2 class="white">Croissant</h2>
+            </div>
+            <ul class="flex">
+                <li><a href="#kipferl">Kipferl</a></li>
+                <li><a href="#cresent">Cresent</a></li>
+                <li><a href="#dessert">Dessert</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="start">
+        <p class="the">The Story of </p>
+        <h1>croissant</h1>
+        <img src="croissa.png" class="cro">
+        <img src="croissan.png" class="croi">
+        <img src="re.png" class="re">
+        <img src="plate.png" class="plate">
+        <p class="first"> 크루아상 탄생 드라마 : 전쟁 기념품으로 태어나 아침 식탁을 정복하다...!</p>        
+    </header>
+
+    <section>
+        <div class="wrap">
+            <img src="fork.png" class="fork">
+            <p class="circle">크루아상은 프랑스어로 “초승달(crescent)”을 의미하며, 초승달처럼 생긴 페이스트리의 모양에서 비롯된 이름입니다. 프랑스의 대표적인 페이스트리로 많이 알려져 있는 빵 입니다!</p>
+            <img src="cir.png" class="cir">
+
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <img src="croissa.png" class="croissa">
+            <h2 class="but">그런데......</h2>
+            <h2 class="cen">크루아상은 사실 프랑스에서 기원된 빵이 아닙니다...!!</h2>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap">
+            <img src="what.png" class="what">
+            <h2 class="le">그러면 도대체 크루아상은 어떻게 탄생한걸까요?</h2>
+            
+        </div>
+    </section>
+
+    <section class="war">
+        <div class="wrap">
+            
+            <h2 class="warr">1683, 빈 공방전에서 만들어진 크루아상</h2>
+            <p class="warrr">크루아상의 기원은 프랑스가 아닌, 1683년 오스트리아의 수도 빈에서 시작된 피 튀기는 전쟁터였습니다. 이슬람 국가인 오스만 제국이 유럽 전체를 위협하며 빈을 포위했습니다. 
+            그러다 1683년, 오스트리아의 빈을 포위한 오스만 제국은 성벽을 무너뜨리기 위해 
+            한밤중에 몰래 지하터널을 파서 빈으로 잠입을 시도하였습니다...!</p>
+            
+        </div>
+    </section>
+
+    <section class="brown">
+        <div class="wrap">
+            <h2 class="how">하지만!</h2>
+            
+            <img src="peter.png" class="peter">
+            <p class="wender">다음 날 먹을 빵을 굽기 위해 밤을 새워 일하던 제빵사 피터 벤더(PeterWender)가 <br>이러한 움직임을 알아챘습니다. 그는 땅 밑에서 들려오는 수상한 소리를 듣고 군대에 경보를 울렸고, 덕분에 빈은 함락 위기에서 벗어나 전쟁에서 승리할 수 있었습니다!!</p>
+            <img src="line.png" class="line">
+        </div>     
+    </section>
+
+    <section class="brown">
+        <div class="wrap">
+            <img src="flag.png" class="flag">
+            
+             <p class="win">전쟁에서의 승리를 기념하고 이에 기여한 제빵사 피터 벤더의 <br>공을 기리기 위해 오스만 제국 국기에 그려진 초승달 모양으로 <br>빵을 구울 특권을 그에게 부여하면서 이 영웅적인 사건을 기념하기위해</p>  
+        </div>
+    </section>
+
+    <section>
+        <div class="wrap" id="kipferl">
+            <h2 class="kip">Kipferl</h2>
+            <img src="kipf.png" class="kipf">
+            <h2 class="and">크루아상의 원형인 '킵펠(Kipferl)'이 탄생하게 되었습니다!!</h2>
+            <p class="cre">이 초승달 빵을 먹을 때마다 "우리가 오스만 제국을 짓밟았다!"는 승리감과 복수심을 되새겼다고 합니다!</p>
+            <h2 class="spr">그리고...승리의 빵, 킵펠이 어떻게 프랑스로 퍼져나갔을까요?</h2>
+        </div>
+    </section>
+
+    <section class="again" id="cresent">
+        <div class="wrap">
+            <div class="artboard">
+                <h2>그 빵 다시 만들어줘.</h2>
+            
+                <p class="marii">18세기 후반, 오스트리아 공주였던 마리 앙투아네트가 프랑스 왕비가 되면서 고향인 빈의 빵을 잊지 못해 파리의 제빵사들에게 이 초승달 빵을 만들게 했습니다.</p>
+            
+                <h2 class="okk">OK~~~~~!!!</h2>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="light">
+        <div class="wrap">
+            <h2 class="butt">Butter</h2>
+            <p class="cr">프랑스 제빵사들은 이 킵펠을 자신들의 예술적인 버터 반죽 기술과 결합했습니다. <br>딱딱했던 빵이 버터를 겹겹이 넣어 바삭하고 부드러운 페이스트리로 진화했고, <br>프랑스어로 '초승달'을 뜻하는 ‘크루아상(Croissant)’이라는 새로운 이름을 얻게 되었습니다!!!</p>
+            <p class="after">이후 크루아상은 프랑스 혁명기를 거치며 왕실과 궁정을 벗어나 파리 시민들의 길거리로 나왔고, <br>점차 프랑스 아침 식탁의 필수품으로 자리 잡았습니다.</p>
+            <img src="butter.png" class="butter">
+            <h2 class="plus1">+</h2>
+            <h2 class="eg">Egg</h2>
+            <img src="egg.png" class="egg">
+            <h2 class="plus2">+</h2>
+            <img src="whip.png" class="whip">
+            <img src="spl.png" class="spl">
+            <h2 class="ccr">CROISSANT</h2>
+            <img src="croissan.png" class="crr">
+        </div>
+    </section>
+
+    <section class="light" id="dessert">
+        <div class="wrap">
+            <h2 class="now">그리고 오늘날에는 크루아상이 다양하게 변신하여 색다른 디저트들이 등장했습니다!</h2>
+        </div>
+    </section>
+
+    <section >
+        <div class="wrap flex">
+            
+            <img src="crodle.png" class="crodle">
+        </div>
+
+    </section>        
+
+    <section >        
+        <div class="wrap flex">    
+            <h2 class="ny">뉴욕의 크로넛</h2>
+            <h2 class="kd">K-디저트, 크룽지</h2>
+            <h2 class="coo">크루아상+쿠키, 크루키</h2>
+            <h2 class="ff">크로플</h2>
+        </div>
+        <div class="wrap">
+            <p class="nyy">이외에도 크루아상이 여러 디저트로 변형되어 사람들의 마음을 사로잡고 있습니다!</p>
+        </div>
+    </section>
+    
+    <section class="wall">
+        <div class="wrap">
+            <h2 class="you">지금 당신이 먹는 황금빛 크루아상 한 조각에는 17세기 유럽을 구한 제빵사의 용기와 오스만 제국을 향한 승리의 기록이 담겨 있습니다.</h2>
+           
+            
+            <h2 class="rem">이 빵이 단순한 빵이 아니라, 300년이 넘는 역사의 드라마를 품고 있는 빵이라는 것을 기억하세요!!</h2>
+        </div>
+    </section>
+
+    
+
+    <section class="footer" id="endd">
+        <div class="wrappp">
+            <p class="end1"><a href="#start">The Story of Croissant</a></p>
+            <p class="intro">이 웹사이트는 크루아상이 사실은 전쟁의 복수심으로 태어났다는 역사를 보여줍니다.<br> 1683년 빈 공방전의 영웅담부터 마리 앙투아네트의 이야기, 그리고 현대의 다양한 크루아상들까지.<br> 단순한 빵을 넘어선, 역사와 문화가 겹겹이 쌓인 드라마를 경험하세요!
+            <p class="end2"><a href="#kipferl">Kipferl</a></p>
+            <p class="end3"><a href="#cresent">Cresent</a></p>
+            <p class="end4"><a href="#dessert">Dessert</a></p>
+            <p class="email">Email address : sseo0park@gmail.com</p>
+            <img src="dotline.png" class="dot">
+            <h2 class="ending">croissant</h2>
+            <p class="cop">TheStoryofCroissant&copy;2025 박서영 모든 권리보유.</p>
+        </div>
+    </footer>
+</body>
+</html>
